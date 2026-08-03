@@ -28,14 +28,15 @@ distributors, and manufacturers — we do not sell to end users.
 - **Metrology** — calibration procedures, traceability, test benches
 - **Production** — series manufacturing, component sourcing (partly China-based)
 
+<!-- TODO(Mikhail): раздел скрыт до заполнения — публиковать заглушки на витрине нельзя.
+     Раскомментировать, подставив реальные данные. Только по G&N Devices (Armenia).
+
 ## Quality and compliance
 
-<!-- TODO(Mikhail): заполнить точными номерами сертификатов и органов сертификации.
-     Пустой раздел лучше не публиковать — для due diligence это первое, что проверяют.
-     Указывать здесь только то, что относится к G&N Devices (Armenia). -->
+- ISO 9001 — certificate <NUMBER>, issued by <BODY>, valid until <DATE>
+- Calibration traceability — traceable to <STANDARD> via <LABORATORY>
 
-- ISO — *[номер сертификата, орган, срок действия]*
-- Calibration traceability — *[к какому эталону, через какую лабораторию]*
+-->
 
 ## Repositories
 
@@ -50,9 +51,9 @@ What we publish here:
 
 ## Contact
 
-- Partnerships and quotations: *[email]*
-- Technical / integration questions: *[email]*
-- Web: [gndevices.com](https://www.gndevices.com)
+Partnership enquiries, quotations, and technical questions:
+[gndevices.com](https://www.gndevices.com)
 
-<!-- TODO(Mikhail): использовать доменные адреса (@gndevices.com), не личные и не gmail.
-     Для due diligence личный gmail в контактах компании — заметный минус. -->
+<!-- TODO(Mikhail): добавить прямые доменные адреса (@gndevices.com), когда будут заведены.
+     Личный gmail в контактах компании для due diligence — заметный минус,
+     поэтому пока ведём на сайт, а не на почту. -->
